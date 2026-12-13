@@ -1,0 +1,34 @@
+# 말씀극장 — 출애굽기 1~5장 (그림·낭독)
+
+말씀극장 성경 앱의 **출애굽기 1~5장** 그림과 낭독 파일만 모아 둔 저장소입니다.
+앱 본체와 다른 장(창세기 1~50장 등)은 `bmhee6005-oss/bible-theater` 저장소에 있습니다.
+
+## 폴더 구성
+
+```
+bible-theater-exodus/
+├── adult/
+│   ├── images/   ← 어른용 그림 ex01_v1.jpg ~ ex05_v23.jpg
+│   └── audio/    ← 어른용 낭독 ex01_v1.mp3 ~ ex05_v23.mp3
+├── kids/
+│   ├── images/   ← 어린이용 그림 ex01_v1.jpg ~ ex05_v23.jpg
+│   └── audio/    ← 어린이용 낭독 ex01_v1.mp3 ~ ex05_v23.mp3
+├── .nojekyll     ← GitHub Pages가 파일을 그대로 내보내도록 하는 빈 파일 (지우지 마세요)
+└── README.md     ← 이 안내문
+```
+
+- 파일 이름 규칙: `ex(장 번호 두 자리)_v(절 번호).jpg` / `.mp3`
+  예) `ex03_v14.jpg` = 출애굽기 3장 14절 그림
+- 어른용·어린이용 각각 그림 123장, 낭독 123편 (합계 492개 파일)
+
+## 인터넷 주소
+
+GitHub Pages를 켜면 아래 주소로 파일을 바로 부를 수 있습니다.
+
+```
+https://bmhee6005-oss.github.io/bible-theater-exodus/adult/images/ex01_v1.jpg
+https://bmhee6005-oss.github.io/bible-theater-exodus/kids/audio/ex01_v1.mp3
+```
+
+Pages 켜는 방법: 저장소 **Settings → Pages → Source: Deploy from a branch →
+Branch: `main` / `/ (root)` → Save**
